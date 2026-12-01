@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org">
+<suite name="HapifyMe API Test Suite" verbose="1">
+    <test name="User Lifecycle E2E Tests">
+        <classes>
+            <class name="com.hapifyme.api.tests.UserLifecycleTest"/>
+        </classes>
+    </test>
+</suite>
